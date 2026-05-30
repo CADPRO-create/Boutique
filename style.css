@@ -1,0 +1,305 @@
+/* Style général de la page */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Corps du site */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    color: #222;
+}
+
+/* En-tête */
+.header {
+    background-color: #111;
+    color: white;
+}
+
+/* Barre de navigation */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 8%;
+}
+
+/* Logo */
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* Liste des liens */
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+/* Liens du menu */
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+/* Effet au survol */
+.nav-links a:hover {
+    color: #ffb703;
+}
+
+/* Section hero */
+.hero {
+    min-height: 70vh;
+    background: linear-gradient(
+        rgba(0, 0, 0, 0.55),
+        rgba(0, 0, 0, 0.55)
+    ),
+    url("https://images.unsplash.com/photo-1441986300917-64674bd600d8");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px;
+}
+
+/* Contenu de la section hero */
+.hero-content h2 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+/* Texte hero */
+.hero-content p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+/* Bouton hero */
+.hero-button {
+    background-color: #ffb703;
+    color: #111;
+    padding: 14px 28px;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+/* Effet bouton hero */
+.hero-button:hover {
+    background-color: white;
+}
+
+/* Section produits */
+.products-section {
+    padding: 70px 8%;
+    background-color: #ffffff;
+}
+
+/* Titre de section */
+.section-title {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 50px;
+}
+
+/* Conteneur des produits */
+.products-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+/* Carte produit */
+.product-card {
+    background-color: #f8f8f8;
+    border-radius: 18px;
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 25px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.10);
+    transition: transform 0.3s ease;
+}
+
+/* Effet au survol des cartes */
+.product-card:hover {
+    transform: translateY(-8px);
+}
+
+/* Image produit */
+.product-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+/* Titre produit */
+.product-card h3 {
+    font-size: 22px;
+    margin: 20px 0 10px;
+}
+
+/* Description produit */
+.product-card p {
+    font-size: 15px;
+    padding: 0 20px;
+    margin-bottom: 20px;
+    color: #555;
+}
+
+/* Bouton acheter */
+.product-card button {
+    background-color: #111;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Effet bouton acheter */
+.product-card button:hover {
+    background-color: #ffb703;
+    color: #111;
+}
+
+/* Pied de page */
+.footer {
+    background-color: #111;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    line-height: 1.8;
+}
+
+
+/* Version tablette */
+@media screen and (max-width: 992px) {
+
+    .products-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero-content h2 {
+        font-size: 38px;
+    }
+
+}
+
+
+/* Section contact */
+.contact-section {
+    padding: 70px 8%;
+    background-color: #f5f5f5;
+}
+
+/* Conteneur contact */
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+/* Bloc informations contact */
+.contact-info {
+    background-color: white;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Titre contact */
+.contact-info h3 {
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+/* Texte contact */
+.contact-info p {
+    margin-bottom: 12px;
+    color: #555;
+    line-height: 1.6;
+}
+
+/* Formulaire contact */
+.contact-form {
+    background-color: white;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+/* Champs du formulaire */
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 15px;
+}
+
+/* Zone de message */
+.contact-form textarea {
+    height: 140px;
+    resize: none;
+}
+
+/* Bouton envoyer */
+.contact-form button {
+    background-color: #111;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Effet bouton envoyer */
+.contact-form button:hover {
+    background-color: #ffb703;
+    color: #111;
+}
+
+
+/* Version mobile - toujours à la fin */
+@media screen and (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .hero-content h2 {
+        font-size: 30px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+
+    .products-container {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+}
